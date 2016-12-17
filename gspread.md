@@ -16,7 +16,10 @@ In short, we have set up a *service account* with an email address of `${account
 Authentication
 ---
 
-    scopes = ['https://spreadsheets.google.com/feeds/spreadsheets/private/full']
+    import gspread
+    from oauth2client.service_account import ServiceAccountCredentials
+
+    scopes = ['https://spreadsheets.google.com/feeds']
     credentials = ServiceAccountCredentials.from_json_keyfile_name('${json_file_path}', scopes)
     gc = gspread.authorize(credentials)
 
