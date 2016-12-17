@@ -31,3 +31,8 @@ Google Spreadsheet Document Permission
 That's because the service account does not have any Google Spreadsheet document. In our cases, we have a spreadsheet document in a personal Google account (e.g., `******@gmail.com`) and we would like to access it from our service account (via Google API). The solution was to grant an appropriate permission to the service account email.
 
 ![image](https://cloud.githubusercontent.com/assets/136119/21288076/29f0da82-c4bd-11e6-8ce1-36268da066cc.png)
+
+After this step, we were able to access the document as follows:
+
+    >>> gc.openall()
+    [<Spreadsheet 'SB펀드' id:2fXeus_GRPmab7upvoOm_frQ3dHG6oOtEXQqi5_8v3EQ>]
