@@ -17,7 +17,7 @@ Authentication
 ---
 
     scopes = ['https://spreadsheets.google.com/feeds/spreadsheets/private/full']
-    credentials = ServiceAccountCredentials.from_json_keyfile_name('${json_file_path}', scope)
+    credentials = ServiceAccountCredentials.from_json_keyfile_name('${json_file_path}', scopes)
     gc = gspread.authorize(credentials)
 
 However, at this point the `gc` does not have any document.
